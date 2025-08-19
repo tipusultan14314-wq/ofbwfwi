@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AddTON – Staking Rewards</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0a0c15;
+      --ink: #f8f9ff;
+      --muted: #aab0d5;
+      --brand1: #007aff;
+      --brand2: #ff4ce1;
+      --card: #131727;
+      --radius: 14px;
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+    }
+    a {text-decoration: none; color: inherit;}
+
+    /* NAV */
+    nav {
+      display:flex;justify-content:space-between;align-items:center;
+      padding:16px 5%; position:sticky; top:0; background:rgba(10,12,21,.8); backdrop-filter:blur(12px);
+    }
+    .nav-links {display:flex; gap:20px; align-items:center;}
+    .nav-links a {color:var(--muted); font-weight:500; font-size:0.95rem;}
+    .logo {display:flex;align-items:center;gap:8px;font-weight:700;font-size:1.1rem}
+    .logo-circle {width:28px;height:28px;border-radius:50%;background:linear-gradient(135deg,var(--brand1),var(--brand2));}
+
+    /* HERO */
+    header {text-align:center; padding:80px 5% 40px;}
+    header h1 {font-size:2.2rem; font-weight:700; margin-bottom:10px;}
+    .start-btn {display:inline-block;margin-top:10px;background:linear-gradient(135deg,var(--brand1),var(--brand2));padding:10px 22px;border-radius:999px;font-weight:600;}
+    .reward-cards {margin-top:40px; display:flex;justify-content:center; gap:20px;flex-wrap:wrap;}
+    .reward-card {background:var(--card);border-radius:var(--radius);padding:20px 30px;min-width:200px;text-align:center;}
+    .reward-card h2 {font-size:1.4rem;margin-bottom:6px;}
+    .reward-card p {color:var(--muted);font-size:0.9rem;}
+
+    /* GRAPHIC */
+    .graphic {margin:50px auto; max-width:420px;}
+    .graphic img {width:100%;border-radius:50%;}
+
+    /* STEPS */
+    .steps {display:flex;flex-wrap:wrap;gap:16px;justify-content:center;margin:40px auto;max-width:900px;}
+    .step {flex:1;min-width:180px;background:var(--card);padding:16px;border-radius:var(--radius);text-align:center;}
+    .step h3 {margin-bottom:6px;font-size:1rem;}
+    .step p {font-size:0.85rem;color:var(--muted);}
+
+    /* FEATURE PHONE */
+    .feature {display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:40px;padding:60px 5%;}
+    .feature-text {flex:1;min-width:280px;}
+    .feature-text h2 {font-size:2rem;margin-bottom:10px;}
+    .feature-text p {color:var(--muted);}
+    .phone {flex:1;min-width:280px;}
+    .phone img {width:100%;max-width:320px;display:block;margin:auto;}
+
+    /* FOOTER */
+    footer {padding:40px 5%; text-align:center; color:var(--muted); font-size:0.9rem;}
+    .socials {display:flex;justify-content:center;gap:12px;margin:16px 0;}
+    .socials a {background:var(--card);padding:10px 18px;border-radius:var(--radius);}
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav>
+    <div class="logo"><div class="logo-circle"></div> AddTON</div>
+    <div class="nav-links">
+      <a href="#">Ecosystem</a>
+      <a href="#">Developers</a>
+      <a href="#">Rewards</a>
+      <a href="#">Docs</a>
+      <a href="#">Login</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header>
+    <h1>TON Staking Rewards</h1>
+    <p>Earn 2.5x on your tokens</p>
+    <a href="#" class="start-btn">Start Staking</a>
+
+    <div class="reward-cards">
+      <div class="reward-card">
+        <h2>576.90 <span style="font-size:0.8rem">USD</span></h2>
+        <p>+20.5 USD Rewards</p>
+      </div>
+      <div class="reward-card">
+        <h2>2,307.70 <span style="font-size:0.8rem">USD</span></h2>
+        <p>+42.1 USD Rewards</p>
+      </div>
+    </div>
+  </header>
+
+  <!-- GRAPHIC -->
+  <div class="graphic">
+    <img src="https://via.placeholder.com/420x420.png?text=Flower+Graphic" alt="Glowing Flower Graphic">
+  </div>
+
+  <!-- STEPS -->
+  <section class="steps">
+    <div class="step"><h3>Stake</h3><p>Deposit TON into your account and subscribe to package</p></div>
+    <div class="step"><h3>Restake</h3><p>Reinvest your earnings to optimize balance</p></div>
+    <div class="step"><h3>Receive</h3><p>Receive a TON to your staking wallet</p></div>
+    <div class="step"><h3>DeFi</h3><p>Explore funding, lending &amp; DeFi</p></div>
+  </section>
+
+  <!-- FEATURE WITH PHONE -->
+  <section class="feature">
+    <div class="feature-text">
+      <h2>Earn 2.5x automatically</h2>
+      <p>Remove friction and maximize rewards with AddTon staking whenever you want.</p>
+    </div>
+    <div class="phone">
+      <img src="https://via.placeholder.com/300x600.png?text=Phone+Mockup" alt="Phone Mockup">
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>Let’s make a TON of events togTONer</p>
+    <div class="socials">
+      <a href="#">Medium</a>
+      <a href="#">Telegram</a>
+      <a href="#">Twitter</a>
+    </div>
+    <p>©2023 AddTonDAO</p>
+  </footer>
+
+</body>
+</html>
